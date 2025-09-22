@@ -1,0 +1,36 @@
+La universidad le pide construir un programa que le permita determinar la mensualidad que un
+estudiante pagará de acuerdo con la carrera que estudia. Los costos se muestran en la
+siguiente tabla:
+FACULTAD CARRERA COSTO POR CICLO
+MEDICINA
+MEDICINA 22,500.00
+ENFERMERÍA 15,300.00
+PSICOLOGÍA 12,000.00
+NUTRICIÓN 10,000.00
+INGENIERÍA
+ELECTRÓNICA 17,000.00
+SISTEMAS 17,500.00
+INDUSTRIAL 17,500.00
+MECATRÓNICA 20,300.00
+NEGOCIOS
+ADMINISTRACIÓN 13,500.00
+CONTABILIDAD 14,000.00
+MARKETING 16,700.00
+FACULTAD CARRERA COSTO POR CICLO
+EDUCACIÓN
+INICIAL 10,000.00
+PRIMARIA 12,000.00
+SECUNDARIA 12,000.00
+Si el estudiante lleva de 1 – 12 crédito, solo pagará el 75% del costo por ciclo, si lleva de 13 –
+22 créditos pagará el 100% del costo por ciclo y si lleva de 23 – 26 crédito pagará el 115% del
+costo por ciclo.
+Se sabe que el estudiante si su promedio de notas generales es mayor o igual a 16, tendrá un
+descuento del 10% con respecto al costo por ciclo.
+También se sabe que si el estudiante proviene de un colegio nacional tiene un descuento del
+15% del costo por ciclo.
+Y por último si el estudiante desea pagar todo el ciclo, se le descuenta un 5% del costo por
+ciclo y si desea fraccionar en 5 cuotas se le incrementará el 5% del costo por ciclo.
+Debe mostrar en pantalla el costo total por ciclo, el monto a pagar de su carrera, el total de
+créditos, el monto a pagar por créditos, el descuento que tendrá por promedio de nota, el
+descuento por colegio, el descuento o incremento si paga al contado o fracciona, si fracciona
+debe mostrar el pago por mes (5 cuotas) y si no fracciona el monto que debe pagar.

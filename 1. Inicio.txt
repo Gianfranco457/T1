@@ -1,0 +1,73 @@
+1. Inicio
+2. Declaramos Variables 
+      tipo_facultad como texto
+      tipo_carrera como texto
+      tipo_colegio como texto
+      costo_ciclo como entero 
+      cant_crédito como entero
+      Prom_notas como decimal 
+      descuento_pago como decimal 
+      imncremento_pago como decimal 
+      pago_total como decimal
+3. "Ingrese el tipo de facultad"
+   ASIGNAMOS A TIPO_FACULTAD
+   "Ingrese el tipo_carrera"
+   ASIGANMOS A TIPO_CARRERA
+   "Ingrese la cantidad de crédito"
+   ASIGANMOS A CANT_CRÉDITO
+  "Ingrese el promedio"
+   ASIGANMOS A PROMEDIO DE NOTAS
+  "Ingrese el tipo de colegio"
+  ASIGNAMOS A TIPO_COLEGIO 
+4. Según facultad
+       En caso sea Medicina:
+             Medicina : 
+                     Costo por ciclo = 22,500.00
+             Enfermería : 
+                     Costo por ciclo = 15,300.00
+             Psicología : 
+                     Costo por ciclo = 12,000.00
+             Nutrición : 
+                     Costo por ciclo = 10,000.00
+       
+        En caso sea Ingeniería: 
+             Electrónica : 
+                     Costo por ciclo = 17.000.00
+             Sistemas : 
+                     Costo por ciclo = 17,500.00
+             Industrial : 
+                     Costo por ciclo = 17,500.00
+             Mecatrónica : 
+                     Costo por ciclo = 20,300.00
+       
+        En caso sea Negocios:
+             Administración : 
+                     Costo por ciclo = 13,500.00
+             Contabilidad : 
+                     Costo por ciclo = 14,000.00
+             Marketing : 
+                     Costo por ciclo = 16,700.00
+       
+        En caso sea Educación:
+             Inicial : 
+                     Costo por ciclo = 10,000.00
+             Primaria : 
+                     Costo por ciclo = 12,000.00
+             Secundaria : 
+                     Costo por ciclo = 12,000.00
+        Por defecto: 
+                     Costo por ciclo = 0
+5. Si (Crédito = 1-12)
+      PAGA = PAGO_TOTAL - 0.15
+   Si (Crédito = 13-22)
+      PAGA = PAGO_TOTAL
+   Si (Crédito = 23-26)
+      PAGA = PAGO_TOTAL + 0.15
+ Si (colegio nacional)
+
+     
+           
+
+   
+   
+   
